@@ -1,6 +1,6 @@
-🐘 Gaja — Classical AI Companion
+# 🐘 Gaja — Classical AI Companion
 
-🌿 About Gaja
+# 🌿 About Gaja
 
 Gaja is a rule-based AI companion developed as part of my 26 Chatbots AI Learning Challenge.
 
@@ -8,7 +8,8 @@ Unlike modern AI systems that rely on external APIs or large language models, Ga
 
 The project progressively explores classical AI concepts from basic rule matching to advanced goal-driven reasoning.
 
-🧠 AI Concepts Implemented
+# 🧠 AI Concepts Implemented
+
 Level 6 — Fuzzy & Multi-Signal Reasoning
 Rule-Based AI
 Pattern Matching
@@ -41,7 +42,7 @@ Levels 9–10
 
 The later levels extend Gaja's reasoning capabilities toward more advanced classical-AI concepts and combine the reasoning components into a more complete inference system.
 
-⚙️ How Gaja Works
+# ⚙️ How Gaja Works
 
 Gaja follows a reasoning pipeline rather than generating responses freely:
 
@@ -71,7 +72,7 @@ Match / Reasoning
 
 This makes Gaja's decision process more transparent.
 
-🔗 Example of Forward Chaining
+# 🔗 Example of Forward Chaining
 
 Suppose the knowledge base contains:
 
@@ -97,7 +98,7 @@ Artificial Intelligence
 
 The system records the reasoning process through an inference trace.
 
-🔄 Example of Backward Chaining
+# 🔄 Example of Backward Chaining
 
 For a question such as:
 
@@ -122,7 +123,7 @@ Goal Proven ✓
 
 This demonstrates goal-driven reasoning.
 
-🌫️ Fuzzy Reasoning
+# 🌫️ Fuzzy Reasoning
 
 Gaja also handles uncertainty using simple fuzzy membership values.
 
@@ -146,7 +147,7 @@ Extreme
 
 This allows Gaja to respond differently depending on the detected degree of confusion.
 
-🛠️ Technologies
+# 🛠️ Technologies
 HTML5 — Interface structure
 CSS3 — User interface and styling
 JavaScript — AI reasoning engine and interaction
@@ -162,11 +163,11 @@ Gaja currently uses:
 ❌ No external AI model
 
 Everything is implemented using vanilla JavaScript.
-
+# 
 📁 Project Structure
 gaja-classical-ai/
 │
-├── index.html
+├── gaja.html
 ├── gaja.css
 ├── gaja.js
 │
@@ -178,7 +179,7 @@ gaja-classical-ai/
 
 The login files are included if the authentication interface is enabled in the current version.
 
-💬 Example Questions
+# 💬 Example Questions
 
 Try asking Gaja:
 
@@ -194,7 +195,7 @@ Is Deep Learning related to Artificial Intelligence?
 
 These demonstrate different reasoning paths within the system.
 
-🎯 Project Goals
+# 🎯 Project Goals
 
 Gaja was created to understand classical AI by building the reasoning mechanisms rather than simply consuming an AI API.
 
@@ -211,16 +212,15 @@ Progressively increasing AI complexity
 
 No installation or dependencies are required.
 
-Clone the repository:
-git clone https://github.com/YOUR-USERNAME/gaja-classical-ai.git
+Clone the repository: https://github.com/Rakshitha-k2626/Gaja_Chatbot
 Open the project in VS Code.
 Open:
-index.html
+gaja.html
 Run it in a browser.
 
 For the best development experience, you can use the Live Server extension in VS Code.
 
-🌐 Deployment
+# 🌐 Deployment
 
 Gaja can be deployed as a static website using GitHub Pages because the application runs entirely in the browser.
 
@@ -233,13 +233,14 @@ GitHub
 GitHub Pages
      ↓
 Live Web Application
-📚 Learning Journey
 
-Gaja is Chatbot #03 of my 26-chatbot AI learning challenge.
+# 📚 Learning Journey
+
+Gaja is Chatbot AI learning challenge.
 
 The goal of this challenge is to progressively build different AI systems while learning the concepts behind them rather than treating AI as a black box.
-
-#03 Gaja
+   
+   Gaja
      ↓
 Classical AI
      ↓
@@ -253,7 +254,7 @@ Backward Chaining
      ↓
 Explainable Reasoning
 
-⭐ Future Improvements
+# ⭐ Future Improvements
 
 Possible future extensions include:
 
@@ -265,9 +266,11 @@ Additional reasoning strategies
 Persistent user sessions
 Expanded explanation/proof visualization
 More classical AI algorithms
-🐘 Gaja's Philosophy
 
-"I don't predict. I don't generate. I reason using rules."
+# 🐘 Gaja's Philosophy
+
+# "I don't predict. I don't generate. I reason using rules."
+**
 👩‍💻 Author
 
 Rakshitha K.
@@ -275,3 +278,4 @@ Rakshitha K.
 Computer Science and Design Engineering Student
 
 This project is part of my ongoing journey to explore Artificial Intelligence, classical reasoning, and practical AI development.
+**
