@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gaja — Rule-Based AI</title>
+
+    <link rel="stylesheet" href="gaja.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="topbar">
+
+    <div class="brand">
+
+        <div class="gaja-avatar">
+            🐘
+        </div>
+
+        <div class="brand-text">
+
+            <h1>Gaja</h1>
+
+            <p>
+                Classical AI Companion
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="header-actions">
+
+        <div class="system-status">
+
+            <span class="status-dot"></span>
+
+            Rule Engine Active
+
+        </div>
+
+
+        <button
+            class="logout-button"
+            onclick="logout()"
+        >
+            Logout
+        </button>
+
+    </div>
+
+</header>
+
+        <!-- ================= MAIN ================= -->
+
+        <main class="main-area">
+
+            <!-- Welcome -->
+
+            <section class="welcome-section">
+
+                <div class="large-avatar">
+                    🐘
+                </div>
+
+                <span class="welcome-label">
+                    RULE-BASED INTELLIGENCE
+                </span>
+
+                <h2>
+                    Namaste, I'm Gaja.
+                </h2>
+
+                <p>
+                    I don't predict. I don't generate.
+                    <br>
+                    I reason using rules.
+                </p>
+
+            </section>
+
+
+            <!-- Chat -->
+
+            <section
+                class="chat-area"
+                id="chatArea"
+            >
+
+                <!-- Messages appear here -->
+
+            </section>
+
+
+            <!-- Suggestions -->
+
+            <section class="suggestion-section">
+
+                <p>Try asking Gaja</p>
+
+                <div class="suggestions">
+
+                    <button
+                        onclick="useSuggestion('Hello')"
+                    >
+                        👋 Say hello
+                    </button>
+
+                    <button
+                        onclick="useSuggestion('Who are you?')"
+                    >
+                        🐘 Who are you?
+                    </button>
+
+                    <button
+                        onclick="useSuggestion('How do you work?')"
+                    >
+                        ⚙️ How do you work?
+                    </button>
+
+                    <button
+                        onclick="useSuggestion('What is rule based AI?')"
+                    >
+                        🧠 What is Rule-Based AI?
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Reasoning Panel -->
+
+            <aside
+                class="reasoning-panel"
+                id="reasoningPanel"
+            >
+
+                <div class="reasoning-header">
+
+                    <div>
+                        <span class="small-label">
+                            TRANSPARENCY
+                        </span>
+
+                        <h3>Gaja's Reasoning</h3>
+                    </div>
+
+                    <span class="brain-icon">
+                        🧠
+                    </span>
+
+                </div>
+
+
+                <div class="reasoning-content">
+
+                    <div class="reason-item">
+
+                        <span>Intent</span>
+
+                        <strong id="intentValue">
+                            Waiting...
+                        </strong>
+
+                    </div>
+
+
+                    <div class="reason-item">
+
+                        <span>Rule</span>
+
+                        <strong id="ruleValue">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="reason-item">
+
+                        <span>Match</span>
+
+                        <strong id="matchValue">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <p class="reasoning-note">
+                    Gaja's responses come from predefined
+                    rules. No external AI model is being used.
+                </p>
+
+            </aside>
+
+        </main>
+
+
+        <!-- ================= INPUT ================= -->
+
+        <footer class="input-section">
+
+            <div class="input-box">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Talk to Gaja..."
+                    autocomplete="off"
+                >
+
+                <button
+                    id="sendButton"
+                    aria-label="Send message"
+                >
+                    ↑
+                </button>
+
+            </div>
+
+            <div class="footer-info">
+
+                <span>
+                    Gaja #03 of 26
+                </span>
+
+                <span>
+                    Classical AI • Rule-Based System
+                </span>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <script src="gaja.js"></script>
+
+</body>
+
+</html>
