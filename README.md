@@ -1,4 +1,4 @@
-# 🐘 Gaja — Classical AI Companion
+# 🐘 Gaja 
 
 # 🌿 About Gaja
 
